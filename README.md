@@ -2,96 +2,107 @@
 ### Cosas que me gustan y no me gustan de cada una
 
 A lo largo del tiempo he probado distintas plataformas de streaming musical.  
-Aquí dejo una comparación personal con **mis experiencias**, enfocada en lo que más disfruto y lo que menos me convence de cada servicio.
+Aquí dejo una comparación personal basada en mi experiencia.
 
 ---
 
 ## 🍎 Apple Music
-![Apple Music Logo](https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_Music_logo.svg)
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Apple_Music_icon.svg" width="90"/>
+</p>
 
 ### ✅ Lo que me gusta
-- ✨ **Interfaz bonita y limpia**: visualmente es muy agradable y se siente bien integrada con el ecosistema de Apple.  
-- 🧭 **Fácil de usar**: la navegación es intuitiva y no toma mucho tiempo acostumbrarse.  
-- 🖼️ **Portadas personalizables**: poder cambiar la portada de playlists es un detalle pequeño pero muy divertido.  
-- 🔊 **Buena calidad de audio**: la música se escucha clara y con buena fidelidad, especialmente con audífonos compatibles.
+- ✨ Interfaz bonita, limpia y bien integrada con el ecosistema de Apple.
+- 🧭 Navegación sencilla e intuitiva.
+- 🖼️ Posibilidad de cambiar portadas de playlists.
+- 🔊 Muy buena calidad de audio.
 
 ### ❌ Lo que no me gusta
-- 🚫 **No se pueden bloquear artistas ni canciones**, lo cual es frustrante cuando algo aparece repetidamente.  
-- 🔍 **Difícil encontrar playlists creadas por otros usuarios**, no están tan bien destacadas.  
-- 📻 **Pocos radios y playlists oficiales**, comparado con otras plataformas.
+- 🚫 No se pueden bloquear artistas ni canciones.
+- 🔍 Es difícil encontrar playlists creadas por otros usuarios.
+- 📻 Pocas radios y playlists oficiales.
 
 ---
 
 ## 🟢 Spotify
-![Spotify Logo](https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg)
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" width="90"/>
+</p>
 
 ### ✅ Lo que me gusta
-- 👍 **Muy fácil de usar** y familiar para la mayoría de las personas.  
-- 📻 **Gran variedad de playlists y radios**, tanto oficiales como creadas por usuarios.  
-- 🚫 **Permite bloquear artistas**, lo que mejora mucho la experiencia personalizada.  
-- 🎶 **Descubrimiento de música bastante bueno** gracias a sus algoritmos.
+- 👍 Muy fácil de usar.
+- 📻 Gran variedad de playlists y radios.
+- 🚫 Permite bloquear artistas.
+- 🎶 Buen sistema de descubrimiento musical.
 
 ### ❌ Lo que no me gusta
-- 💸 **Suben los precios con mucha frecuencia**, lo que puede ser molesto.  
-- 📢 **Autoplay constante de artistas que pagan promoción**, incluso cuando no encajan con mis gustos.  
-- 🎨 **Colores de la interfaz muy bonitos**, pero a veces se sienten demasiado llamativos.
+- 💸 Aumentos de precio frecuentes.
+- 📢 Autoplay constante de artistas promocionados.
+- 🎨 Colores de interfaz muy llamativos.
 
 ---
 
 ## 🌊 Tidal
-![Tidal Logo](https://upload.wikimedia.org/wikipedia/commons/5/5a/Tidal_Logo.svg)
+<p align="center">
+  <img src="[https://cdn-icons-png.flaticon.com/512/2111/2111748.png]" width="90"/>
+</p>
 
 ### ✅ Lo que me gusta
-- ✔️ **Funciona correctamente** y cumple con lo básico sin fallas graves.  
-- 🔊 **Enfoque en calidad de audio**, pensado para quienes priorizan el sonido.
+- ✔️ Funciona de forma estable.
+- 🔊 Enfoque en calidad de audio.
 
 ### ❌ Lo que no me gusta
-- 🧱 **Interfaz muy rudimental**, se siente poco moderna.  
-- 🎵 **Catálogo de música limitado**, especialmente en comparación con otras plataformas más populares.
+- 🧱 Interfaz muy básica.
+- 🎵 Catálogo limitado.
 
 ---
 
 ## 📦 Amazon Music
-![Amazon Music Logo](https://upload.wikimedia.org/wikipedia/commons/9/92/Amazon_Music_logo.svg)
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/92/Amazon_Music_logo.svg" width="90"/>
+</p>
 
 ### ✅ Lo que me gusta
-- 🙂 **Interfaz sencilla**, sin demasiadas complicaciones.  
-- 🆓 **Incluida gratis con ciertas compras o suscripciones de Amazon**, lo cual es conveniente.
+- 🙂 Interfaz sencilla.
+- 🆓 Incluido con algunas suscripciones de Amazon.
 
 ### ❌ Lo que no me gusta
-- 📻 **Pocas opciones de radios y playlists**, la exploración es limitada.  
-- 🎨 **Interfaz no muy bonita**, visualmente se siente básica.  
-- 🔎 **Mal motor de búsqueda**, a veces cuesta encontrar canciones o artistas específicos.
+- 📻 Pocas radios y playlists.
+- 🎨 Interfaz poco atractiva.
+- 🔎 Motor de búsqueda deficiente.
 
 ---
 
 ## ▶️ YouTube Music
-![YouTube Music Logo](https://upload.wikimedia.org/wikipedia/commons/6/6a/Youtube_Music_icon.svg)
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Youtube_Music_icon.svg" width="90"/>
+</p>
 
 ### ✅ Lo que me gusta
-- 🎧 **Incluye canciones no oficiales**, covers y versiones que no están en otras plataformas.  
-- 🎥 **Más videos musicales**, ideal si te gusta ver clips mientras escuchas música.  
-- 💳 **Si pagas incluye YouTube normal**, lo cual agrega mucho valor.  
-- 👎 **Se puede dar “no me gusta” a canciones** y dejan de aparecer.
+- 🎧 Incluye canciones no oficiales y covers.
+- 🎥 Más videos musicales.
+- 💳 Incluye YouTube sin anuncios.
+- 👎 Permite dar “no me gusta” a canciones.
 
 ### ❌ Lo que no me gusta
-- 🧩 **La interfaz no es la mejor**, puede sentirse algo desordenada.  
-- 🔉 **Calidad de audio no tan alta** comparada con servicios más enfocados en sonido.
+- 🧩 Interfaz mejorable.
+- 🔉 Calidad de audio inferior a otras plataformas.
 
 ---
 
 ## 💜 Deezer
-![Deezer Logo](https://upload.wikimedia.org/wikipedia/commons/7/7e/Deezer_logo.svg)
+<p align="center">
+  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111689.png" width="90"/>
+</p>
 
 ### ✅ Lo que me gusta
-- 💜 **Interfaz bonita y color morado distintivo**.  
-- 🧘 **Sencilla de usar**, sin exceso de anuncios o distracciones visuales.  
-- 👍 **Experiencia limpia y tranquila**.
+- 💜 Interfaz atractiva y minimalista.
+- 🧘 Experiencia limpia, sin saturación visual.
 
 ### ❌ Lo que no me gusta
-- 📻 **Pocas opciones de radios y playlists**, se queda corto en exploración.  
-- ⚙️ **Opciones limitadas** de personalización.  
-- 🚫 **No se pueden bloquear artistas ni canciones**, algo que considero básico.
+- 📻 Pocas radios y playlists.
+- ⚙️ Opciones limitadas.
+- 🚫 No se pueden bloquear artistas ni canciones.
 
 ---
 
