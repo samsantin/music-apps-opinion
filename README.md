@@ -44,8 +44,10 @@ Aquí dejo una comparación personal basada en mi experiencia.
 
 ## 🌊 Tidal
 <p align="center">
-  <img src="[https://cdn-icons-png.flaticon.com/512/2111/2111748.png]" width="90"/>
+  <img src="https://upload.wikimedia.org/wikipedia/en/3/36/TIDAL_Music_AB.png" width="90"/>
 </p>
+
+
 
 ### ✅ Lo que me gusta
 - ✔️ Funciona de forma estable.
@@ -92,7 +94,7 @@ Aquí dejo una comparación personal basada en mi experiencia.
 
 ## 💜 Deezer
 <p align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/2111/2111689.png" width="90"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deezer_logo%2C_2023.svg/960px-Deezer_logo%2C_2023.svg.png" width="90"/>
 </p>
 
 ### ✅ Lo que me gusta
@@ -108,7 +110,4 @@ Aquí dejo una comparación personal basada en mi experiencia.
 
 ## 🎶 Conclusión
 
-
 No contraten Tidal, las demás están bien.
-Cada plataforma tiene sus **fortalezas y debilidades**. Algunas destacan por su interfaz, otras por su catálogo o por funciones específicas.  
-La mejor opción depende de **qué tan importante sea para ti la calidad de audio, la personalización, el descubrimiento de música o el precio**.
